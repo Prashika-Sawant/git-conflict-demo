@@ -1,1 +1,2 @@
-This is my Git conflict demo project.
+This project demonstrates intentional merge conflicts.
+Edited in feature-B branch.
