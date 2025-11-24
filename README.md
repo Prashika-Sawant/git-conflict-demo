@@ -1,2 +1,2 @@
-This project explains merge conflicts. 
-Edited in feature-A branch.
+This project demonstrates intentional merge conflicts.
+This includes edits from both branches A and B.
